@@ -1,0 +1,21 @@
+body {
+	margin:0;
+}
+header {
+	background-color:pink;
+	padding:10px;
+	text-align:center;
+	color:white;
+	font-weight:bold;
+}
+li {
+	display:inline;
+	margin:20px;
+}
+.mfana {
+	background-color:;
+}
+.mfanap {
+	float:right;
+	margin-right:450px;
+}
